@@ -2,8 +2,8 @@
 A virtual machine for the CantC language.
 
 ### CantC Suite
-- CantC Compiler
-- CantC Disassembler
+- [CantC Compiler](https://github.com/Theboys619/CantC-Compiler)
+- [CantC Disassembler](https://github.com/Theboys619/CantC-Disassembler)
 
 ### Examples
 
